@@ -53,7 +53,8 @@
 
 **결과:** 따라서 누산기에는 5가 들어갑니다.
 
-<img width="822" height="449" alt="image" src="https://github.com/user-attachments/assets/49e86e4e-b7d3-42b8-b2ea-25cccd231aa3" />
+<img width="1007" height="557" alt="image" src="https://github.com/user-attachments/assets/8b1e93be-6d00-4b4b-a6e0-f4474ef58d0f" />
+
 
 ---
 
