@@ -73,7 +73,7 @@ Teachable Machine에서 사용하는 모델의 사용법을 익힌다.
 
 # 웹 링크
 
-file:///C:/Users/wyo12/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/%ED%8B%B0%EC%B2%98%EB%B8%94%EB%A8%B8%EC%8B%A0.html
+https://teachablemachine.withgoogle.com/models/YCegcUTGC/
 
 ## 느낀점
 
