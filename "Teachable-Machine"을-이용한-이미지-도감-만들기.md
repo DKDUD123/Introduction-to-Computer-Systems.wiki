@@ -71,6 +71,9 @@ Teachable Machine에서 사용하는 모델의 사용법을 익힌다.
 
 <img width="263" height="454" alt="스크린샷 2025-11-27 170814" src="https://github.com/user-attachments/assets/41982704-0c26-4628-a86e-0e6476d4ef83" />
 
+# 웹 링크
+
+https://teachablemachine.withgoogle.com/models/[...]
 
 ## 느낀점
 
