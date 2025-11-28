@@ -73,7 +73,7 @@ Teachable Machine에서 사용하는 모델의 사용법을 익힌다.
 
 # 웹 링크
 
-https://teachablemachine.withgoogle.com/models/YCegcUTGC/
+ https://dkdud123.github.io/Introduction-to-Computer-Systems/
 
 ## 느낀점
 
