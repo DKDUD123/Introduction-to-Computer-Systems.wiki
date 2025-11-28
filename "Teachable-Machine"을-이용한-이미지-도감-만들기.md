@@ -75,6 +75,8 @@ Teachable Machine에서 사용하는 모델의 사용법을 익힌다.
 
  https://dkdud123.github.io/Introduction-to-Computer-Systems/
 
+https://teachablemachine.withgoogle.com/models/DnzSzyf4T/
+
 ## 느낀점
 
 이미지도감을 처음 만들어 실수가 있었지만 실수을 해결하는 과정이 흥미로웠습니다. 또한 검토에 대한 마음가짐이 깊어졌습니다.
